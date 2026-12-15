@@ -229,15 +229,6 @@ export function TaskPostCard({
               {category}
             </span>
           ) : null}
-          <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#6B7291]">
-            {post.publishedAt
-              ? new Date(post.publishedAt).toLocaleDateString('en-US', {
-                  month: 'short',
-                  day: 'numeric',
-                  year: 'numeric',
-                })
-              : 'Press release'}
-          </p>
           <h3 className="mt-2 line-clamp-2 text-lg font-semibold leading-snug text-[#262E53] group-hover:text-[#3E85BD]">{post.title}</h3>
           <p className="mt-3 line-clamp-3 text-sm leading-relaxed text-[#5c6478]">
             {getExcerpt(content.description || post.summary) || 'Open the release for the full narrative.'}
